@@ -31,5 +31,62 @@ If the cell already exists, return it.
 
 # Get the type, the value and the data format from a cell
 
+There is one important function to get in one call, the value, the type, and the data format from a cell.
+
+There are 3 versions of this function, depending on the way to find the cell.
+
+```
+//1- get the type, the format and the value
+proc.GetCellTypeAndValue(excelSheet, "A2, out ExcelCellValueMulti excelCellValueMulti, out error);
+
+//2- get the type, the format and the value
+proc.GetCellTypeAndValue(excelSheet, 1, 2, out ExcelCellValueMulti excelCellValueMulti, out error);
+
+//3- get the type, the format and the value
+proc.GetCellTypeAndValue(excelSheet, excelCell, out ExcelCellValueMulti excelCellValueMulti, out error);
+
+```
+
+These functions returns the object ExcelCellValueMulti  which contains the type, the value and the data format.
+
+general cases:
+
+```
+if(cellValueMulti.CellType == ExcelCellType.String) -> do something
+if(cellValueMulti.CellType == ExcelCellType.Integer) -> do something
+if(cellValueMulti.CellType == ExcelCellType.Double) -> do something
+if(cellValueMulti.CellType == ExcelCellType.DateOnly) -> do something
+if(cellValueMulti.CellType == ExcelCellType.DateTime) -> do something
+if(cellValueMulti.CellType == ExcelCellType.TimeOnly) -> do something
+```
+
+Error case:
+It was not possible to get the information from the cell.
+
+```
+if(cellValueMulti.CellType == ExcelCellType.Error) -> do something
+```
+
+Sepcific case:
+It was possible to get the type of the cell.
+It can the case if the cell value is empty.
+
+
+```
+if(cellValueMulti.CellType == ExcelCellType.Undefined) -> do something
+```
+
+Cell value is empty:
+
+In Excel i's possible to have a cell set to a type, having colors, borders, ..
+but without any value. The cell is empty (or is blank).
+
+
+```
+if(cellValueMulti.IsEmpty) -> do something
+```
+
+
+
 
 
