@@ -27,7 +27,7 @@ OpenExcelSdk is a kind of wrapper around OpenXML SDK library. OpenExcelSdk offer
 
 ## Get a cell, the value and the type
 
-todo
+[This page explains how to get cell, value type and data format](https://github.com/Pierlam/OpenExcelSdk/wiki/Get-cell-value-type-and-format)
 
 ## Set a value into a cell
 
