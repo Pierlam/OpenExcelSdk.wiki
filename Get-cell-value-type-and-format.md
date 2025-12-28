@@ -49,7 +49,7 @@ proc.GetCellTypeAndValue(excelSheet, excelCell, out ExcelCellValueMulti excelCel
 
 These functions returns the object ExcelCellValueMulti  which contains the type, the value and the data format.
 
-general cases:
+General cases:
 
 ```
 if(cellValueMulti.CellType == ExcelCellType.String) -> do something
@@ -68,9 +68,8 @@ if(cellValueMulti.CellType == ExcelCellType.Error) -> do something
 ```
 
 Sepcific case:
-It was possible to get the type of the cell.
-It can the case if the cell value is empty.
-
+It was not possible to get the type of the cell.
+It happends when the cell value is empty.
 
 ```
 if(cellValueMulti.CellType == ExcelCellType.Undefined) -> do something
@@ -78,7 +77,7 @@ if(cellValueMulti.CellType == ExcelCellType.Undefined) -> do something
 
 Cell value is empty:
 
-In Excel i's possible to have a cell set to a type, having colors, borders, ..
+In Excel it's possible to have a cell set to a type, having colors, borders, ..
 but without any value. The cell is empty (or is blank).
 
 
@@ -86,6 +85,7 @@ but without any value. The cell is empty (or is blank).
 if(cellValueMulti.IsEmpty) -> do something
 ```
 
+In this case, in some situation, the type can be Undefined as explained just above.
 
 
 
