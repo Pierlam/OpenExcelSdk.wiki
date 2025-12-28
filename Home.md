@@ -14,7 +14,7 @@ OpenExcelSdk is a kind of wrapper around OpenXML SDK library. OpenExcelSdk offer
 
 ## Create, Open excel file
 
-[This page explains how to create and to open an excel file.](https://github.com/Pierlam/OpenExcelSdk/wiki/Create,-Open-an-excel-file)
+[This page explains how to create or open an excel file.](https://github.com/Pierlam/OpenExcelSdk/wiki/Create,-Open-an-excel-file)
 
 ## Create, get a sheet
 
