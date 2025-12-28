@@ -21,9 +21,9 @@ OpenExcelSdk is a kind of wrapper around OpenXML SDK library. OpenExcelSdk offer
 [This page explains how to create or get a sheet in an excel file.](https://github.com/Pierlam/OpenExcelSdk/wiki/Get-or-Create-a-sheet)
 
 
-## About row
+## Get a row
 
-todo
+[This page explains how get row one by one from a sheet](https://github.com/Pierlam/OpenExcelSdk/wiki/Get-Row-and-Last-row-index)
 
 ## Get a cell, the value and the type
 
