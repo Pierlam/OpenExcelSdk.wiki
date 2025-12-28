@@ -12,5 +12,24 @@ This Microsoft library is not easy to use, so OpenExcelSdk propose a simple way 
 
 OpenExcelSdk is a kind of wrapper around OpenXML SDK library. OpenExcelSdk offers light and basic framework, main classes are : ExcelFile, ExcelSheet, ExcelRow, ExcelCell. OpenXML SDK classes are always available in each of these classes: SpreadsheetDocument, Sheet, WorkbookPart, Sheet, Row, Cell, ...
 
-Create, Open excel file
+## Create, Open excel file
+
 https://github.com/Pierlam/OpenExcelSdk/wiki/Create,-Open-an-excel-file
+
+## Create, get a sheet
+
+todo
+
+
+## About row
+
+todo
+
+## Get a cell, the value and the type
+
+todo
+
+## Set a value into a cell
+
+todo
+
