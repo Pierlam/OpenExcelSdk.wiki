@@ -46,6 +46,7 @@ proc.GetCellTypeAndValue(excelSheet, 1, 2, out ExcelCellValueMulti excelCellValu
 proc.GetCellTypeAndValue(excelSheet, excelCell, out ExcelCellValueMulti excelCellValueMulti, out error);
 
 ```
+## Get the type
 
 These functions returns the object ExcelCellValueMulti  which contains the type, the value and the data format.
 
@@ -87,6 +88,52 @@ if(cellValueMulti.IsEmpty) -> do something
 
 In this case, in some situation, the type can be Undefined as explained just above.
 
+## Get the value
 
+According to the type you can get the value.
+
+
+```
+if(cellValueMulti.CellType == ExcelCellType.String) 
+{ 
+  Console.WriteLine("value is a string: "+ cellValueMulti.StringValue);
+}
+
+if(cellValueMulti.CellType == ExcelCellType.Integer) 
+{ 
+  Console.WriteLine("value is an integer: "+ cellValueMulti.IntegerValue);
+}
+
+if(cellValueMulti.CellType == ExcelCellType.Double) 
+{ 
+  Console.WriteLine("value is a double: "+ cellValueMulti.DoubleValue);
+}
+
+if(cellValueMulti.CellType == ExcelCellType.DateOnly) 
+{ 
+  Console.WriteLine("value is a DateOnly: "+ cellValueMulti.DateOnlyValue);
+}
+
+if(cellValueMulti.CellType == ExcelCellType.DateTime) 
+{ 
+  Console.WriteLine("value is a DateTime: "+ cellValueMulti.DateTimeValue);
+}
+
+if(cellValueMulti.CellType == ExcelCellType.TimeOnly) 
+{ 
+  Console.WriteLine("value is a TimeOnly: "+ cellValueMulti.TimeOnlyValue);
+}
+```
+
+
+## Get the data format
+
+For some kind of Number (integer and double), all date and also currency, a data format is set.
+
+```
+string format= cellValueMulti.GetFormat();
+```
+
+If there is no format defined for the value of the cell, it will return null.
 
 
