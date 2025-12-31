@@ -4,7 +4,7 @@ It's possible to get a row by index from a sheet.
 
 ```
 // get the row at index 0, the first one
-res = proc.GetRowAt(excelSheet, 0, out ExcelRow row, out error);
+ExcelRow excelRow = proc.GetRowAt(excelSheet, 0);
 if (!res)
 	Console.WriteLine("ERROR, unable to read the row");
 ```
@@ -23,7 +23,7 @@ Console.WriteLine("last row idx: " + lastRowIdx);
 for(int i=0; i<lastRowIdx; i++)
 { 
   // get the current row
-  proc.GetRowAt(excelSheet, 0, out ExcelRow row, out error);
+  ExcelRow excelRow = = proc.GetRowAt(excelSheet, i);
 
   // do something with cells in the row
 }
