@@ -51,3 +51,30 @@ proc.SetCellValue(excelSheet, "C4", new DateOnly(2025,12,28), Definitions.NumFmt
 ```
 
 If you set a value (string, int or double) without format in a existing cell, the defined format of the cell is used as much as possible.
+
+# Set a value, available types
+
+You can set a value with these types:
+
+```
+//-string
+proc.SetCellValue(excelSheet, "C10", "hello");
+
+//-integer
+proc.SetCellValue(excelSheet, "C10", 12);
+
+//-double
+proc.SetCellValue(excelSheet, "C10", 23.45);
+
+//-dateOnly
+proc.SetCellValue(excelSheet, "C10", new DateOnly(2025, 30,12));
+
+//-dateTime
+proc.SetCellValue(excelSheet, "C10", new DateTime(2025, 30,12, 10,23,45));
+
+//-timeOnly
+proc.SetCellValue(excelSheet, "C10", new TimeOnly(10,23,45));
+```
+
+
+
