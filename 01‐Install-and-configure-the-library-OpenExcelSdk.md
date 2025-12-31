@@ -35,7 +35,7 @@ Using the ExcelProcessor object you have created, next action is to create an ex
 ExcelFile excelFile = proc.OpenExcelFile("mydata.xlsx");
 ```
 
-[Next](https://github.com/Pierlam/OpenExcelSdk/wiki/Create,-Open-an-excel-file)
+[More details> Create or open an excel file](https://github.com/Pierlam/OpenExcelSdk/wiki/Create,-Open-an-excel-file)
 
 
 
