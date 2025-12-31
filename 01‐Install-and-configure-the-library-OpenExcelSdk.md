@@ -26,4 +26,17 @@ ExcelProcessor proc = new ExcelProcessor();
 
 Then you can use all functions available in this object.
 
+# next, open or create an excel file
+
+Using the ExcelProcessor object you have created, next action is to create an excel file:
+
+```
+// example: open an existing file
+ExcelFile excelFile = proc.OpenExcelFile("mydata.xlsx");
+```
+
+[Next](https://github.com/Pierlam/OpenExcelSdk/wiki/Create,-Open-an-excel-file)
+
+
+
 
