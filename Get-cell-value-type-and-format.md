@@ -36,36 +36,37 @@ There is one important function to get in one call, the value, the type, and the
 There are 3 versions of this function, depending on the way to find the cell.
 
 ```
-//1- get the type and the value 
+//1- get the type and the value, by cell reference 
 ExcelCellValue excelCellValue= proc.GetCellValue(excelSheet, "A2);
 
-//2- get the type, the format and the value
+//2- get the type, the format and the value, by column and row indexes
 ExcelCellValue excelCellValue= proc.GetCellValue(excelSheet, 1, 2);
 
-//3- get the type, the format and the value
+//3- get the type, the format and the value, by cell object
+ExcelCell excelCell= proc.GetCellAt(excelSheet, 2, 7);
 ExcelCellValue excelCellValue= proc.GetCellValue(excelSheet, excelCell);
 
 ```
 ## Get the type
 
-These functions returns the object ExcelCellValueMulti  which contains the type, the value and the data format.
+These functions returns the object ExcelCellValue  which contains the type, the value and the data format.
 
 General cases:
 
 ```
-if(cellValueMulti.CellType == ExcelCellType.String) -> do something
-if(cellValueMulti.CellType == ExcelCellType.Integer) -> do something
-if(cellValueMulti.CellType == ExcelCellType.Double) -> do something
-if(cellValueMulti.CellType == ExcelCellType.DateOnly) -> do something
-if(cellValueMulti.CellType == ExcelCellType.DateTime) -> do something
-if(cellValueMulti.CellType == ExcelCellType.TimeOnly) -> do something
+if(cellValue.CellType == ExcelCellType.String) -> do something
+if(cellValue.CellType == ExcelCellType.Integer) -> do something
+if(cellValue.CellType == ExcelCellType.Double) -> do something
+if(cellValue.CellType == ExcelCellType.DateOnly) -> do something
+if(cellValue.CellType == ExcelCellType.DateTime) -> do something
+if(cellValue.CellType == ExcelCellType.TimeOnly) -> do something
 ```
 
 Error case:
 It was not possible to get the information from the cell.
 
 ```
-if(cellValueMulti.CellType == ExcelCellType.Error) -> do something
+if(cellValue.CellType == ExcelCellType.Error) -> do something
 ```
 
 Sepcific case:
@@ -73,7 +74,7 @@ It was not possible to get the type of the cell.
 It happends when the cell value is empty.
 
 ```
-if(cellValueMulti.CellType == ExcelCellType.Undefined) -> do something
+if(cellValue.CellType == ExcelCellType.Undefined) -> do something
 ```
 
 Cell value is empty:
@@ -83,7 +84,7 @@ but without any value. The cell is empty (or is blank).
 
 
 ```
-if(cellValueMulti.IsEmpty) -> do something
+if(cellValue.IsEmpty) -> do something
 ```
 
 In this case, in some situation, the type can be Undefined as explained just above.
@@ -94,14 +95,14 @@ According to the type you can get the value.
 
 
 ```
-if(cellValueMulti.CellType == ExcelCellType.String) 
+if(cellValue.CellType == ExcelCellType.String) 
 { 
-  Console.WriteLine("value is a string: "+ cellValueMulti.StringValue);
+  Console.WriteLine("value is a string: "+ cellValue.StringValue);
 }
 
-if(cellValueMulti.CellType == ExcelCellType.Integer) 
+if(cellValue.CellType == ExcelCellType.Integer) 
 { 
-  Console.WriteLine("value is an integer: "+ cellValueMulti.IntegerValue);
+  Console.WriteLine("value is an integer: "+ cellValue.IntegerValue);
 }
 
 if(cellValueMulti.CellType == ExcelCellType.Double) 
@@ -109,29 +110,31 @@ if(cellValueMulti.CellType == ExcelCellType.Double)
   Console.WriteLine("value is a double: "+ cellValueMulti.DoubleValue);
 }
 
-if(cellValueMulti.CellType == ExcelCellType.DateOnly) 
+if(cellValue.CellType == ExcelCellType.DateOnly) 
 { 
-  Console.WriteLine("value is a DateOnly: "+ cellValueMulti.DateOnlyValue);
+  Console.WriteLine("value is a DateOnly: "+ cellValue.DateOnlyValue);
 }
 
-if(cellValueMulti.CellType == ExcelCellType.DateTime) 
+if(cellValue.CellType == ExcelCellType.DateTime) 
 { 
-  Console.WriteLine("value is a DateTime: "+ cellValueMulti.DateTimeValue);
+  Console.WriteLine("value is a DateTime: "+ cellValue.DateTimeValue);
 }
 
-if(cellValueMulti.CellType == ExcelCellType.TimeOnly) 
+if(cellValue.CellType == ExcelCellType.TimeOnly) 
 { 
-  Console.WriteLine("value is a TimeOnly: "+ cellValueMulti.TimeOnlyValue);
+  Console.WriteLine("value is a TimeOnly: "+ cellValue.TimeOnlyValue);
 }
 ```
 
 
-## Get the data format
+## Get the number format
 
-For some kind of Number (integer and double), all date and also currency, a data format is set.
+For some kind of Number (integer and double), all date and also currency, a number format is set.
 
 ```
-string format= cellValueMulti.GetFormat();
+int format= cellValue.NumberFormatId;
+
+string format= cellValue.NumberFormat;
 ```
 
 If there is no format defined for the value of the cell, it will return null.
