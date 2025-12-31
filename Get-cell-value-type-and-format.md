@@ -4,10 +4,10 @@ There are 2 methods to get a cell from a sheet; by address name e.g. "A2" or by 
 
 ```
 // 1-By address name: get cell at B7
-proc.GetCellAt(excelSheet, "B7", out ExcelCell excelCell, out error);
+ExcelCell excelCell= proc.GetCellAt(excelSheet, "B7");
 
 // 2-By col and row index: get cell at B7: row: B/2, col:7
-proc.GetCellAt(excelSheet, 2, 7, out ExcelCell excelCell, out error);
+ExcelCell excelCell= proc.GetCellAt(excelSheet, 2, 7);
 ```
 
 If the cell doesn't exists, excelCell is null.
@@ -23,7 +23,7 @@ This method below create a new cell in a sheet at the defined column and row.
 
 ```
 // create a cell at B2 position 
-res = proc.CreateCell(excelSheet, 2, 2, out excelCell, out error);
+ExcelCell excelCell = proc.CreateCell(excelSheet, "B2");
 ```
 
 If the cell already exists, return it.
@@ -36,14 +36,14 @@ There is one important function to get in one call, the value, the type, and the
 There are 3 versions of this function, depending on the way to find the cell.
 
 ```
-//1- get the type, the format and the value
-proc.GetCellTypeAndValue(excelSheet, "A2, out ExcelCellValueMulti excelCellValueMulti, out error);
+//1- get the type and the value 
+ExcelCellValue excelCellValue= proc.GetCellValue(excelSheet, "A2);
 
 //2- get the type, the format and the value
-proc.GetCellTypeAndValue(excelSheet, 1, 2, out ExcelCellValueMulti excelCellValueMulti, out error);
+ExcelCellValue excelCellValue= proc.GetCellValue(excelSheet, 1, 2);
 
 //3- get the type, the format and the value
-proc.GetCellTypeAndValue(excelSheet, excelCell, out ExcelCellValueMulti excelCellValueMulti, out error);
+ExcelCellValue excelCellValue= proc.GetCellValue(excelSheet, excelCell);
 
 ```
 ## Get the type
