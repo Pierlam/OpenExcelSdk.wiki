@@ -70,7 +70,7 @@ if(excelCellValue.CellType == ExcelCellType.Error) -> do something
 ## Cell is empty (or blank)
 
 Cell can be set with a value or can be empty.
-An empty cell can have style like, fill (bg/fg color), border, ...
+An empty cell can have style like Fill (bg/fg color), Border, ...
 
 In some cases, it's not possible to define the type of the cell so the type is Undefined.
 
@@ -93,32 +93,32 @@ According to the type you can get the value.
 ```
 if(excelCellValue.CellType == ExcelCellType.String) 
 { 
-  Console.WriteLine("value is a string: "+ cellValue.StringValue);
+  Console.WriteLine("value is a string: "+ excelCellValue.StringValue);
 }
 
 if(excelCellValue.CellType == ExcelCellType.Integer) 
 { 
-  Console.WriteLine("value is an integer: "+ cellValue.IntegerValue);
+  Console.WriteLine("value is an integer: "+ excelCellValue.IntegerValue);
 }
 
 if(excelCellValue.CellType == ExcelCellType.Double) 
 { 
-  Console.WriteLine("value is a double: "+ cellValue.DoubleValue);
+  Console.WriteLine("value is a double: "+ excelCellValue.DoubleValue);
 }
 
 if(excelCellValue.CellType == ExcelCellType.DateOnly) 
 { 
-  Console.WriteLine("value is a DateOnly: "+ cellValue.DateOnlyValue);
+  Console.WriteLine("value is a DateOnly: "+ excelCellValue.DateOnlyValue);
 }
 
 if(excelCellValue.CellType == ExcelCellType.DateTime) 
 { 
-  Console.WriteLine("value is a DateTime: "+ cellValue.DateTimeValue);
+  Console.WriteLine("value is a DateTime: "+ excelCellValue.DateTimeValue);
 }
 
 if(excelCellValue.CellType == ExcelCellType.TimeOnly) 
 { 
-  Console.WriteLine("value is a TimeOnly: "+ cellValue.TimeOnlyValue);
+  Console.WriteLine("value is a TimeOnly: "+ excelCellValue.TimeOnlyValue);
 }
 ```
 
