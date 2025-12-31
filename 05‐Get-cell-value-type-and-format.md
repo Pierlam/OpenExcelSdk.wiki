@@ -128,9 +128,9 @@ if(excelCellValue.CellType == ExcelCellType.TimeOnly)
 For some kind of Number (integer and double), all date and also currency, a number format is set.
 
 ```
-int format= cellValue.NumberFormatId;
+int format= excelCellValue.NumberFormatId;
 
-string format= cellValue.NumberFormat;
+string format= excelCellValue.NumberFormat;
 ```
 
 If there is no format defined for the value of the cell, it will return null.
