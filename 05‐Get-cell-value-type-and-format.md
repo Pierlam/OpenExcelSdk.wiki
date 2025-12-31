@@ -47,47 +47,43 @@ ExcelCell excelCell= proc.GetCellAt(excelSheet, 2, 7);
 ExcelCellValue excelCellValue= proc.GetCellValue(excelSheet, excelCell);
 
 ```
-## Get the type
+## Get the type, general cases
 
 These functions returns the object ExcelCellValue  which contains the type, the value and the data format.
 
-General cases:
-
 ```
-if(cellValue.CellType == ExcelCellType.String) -> do something
-if(cellValue.CellType == ExcelCellType.Integer) -> do something
-if(cellValue.CellType == ExcelCellType.Double) -> do something
-if(cellValue.CellType == ExcelCellType.DateOnly) -> do something
-if(cellValue.CellType == ExcelCellType.DateTime) -> do something
-if(cellValue.CellType == ExcelCellType.TimeOnly) -> do something
+if(excelCellValue.CellType == ExcelCellType.String) -> do something
+if(excelCellValue.CellType == ExcelCellType.Integer) -> do something
+if(excelCellValue.CellType == ExcelCellType.Double) -> do something
+if(excelCellValue.CellType == ExcelCellType.DateOnly) -> do something
+if(excelCellValue.CellType == ExcelCellType.DateTime) -> do something
+if(excelCellValue.CellType == ExcelCellType.TimeOnly) -> do something
 ```
 
 Error case:
 It was not possible to get the information from the cell.
 
 ```
-if(cellValue.CellType == ExcelCellType.Error) -> do something
+if(excelCellValue.CellType == ExcelCellType.Error) -> do something
 ```
 
-Sepcific case:
-It was not possible to get the type of the cell.
-It happends when the cell value is empty.
+## Cell is empty (or blank)
+
+Cell can be set with a value or can be empty.
+An empty cell can have style like, fill (bg/fg color), border, ...
+
+In some cases, it's not possible to define the type of the cell so the type is Undefined.
 
 ```
-if(cellValue.CellType == ExcelCellType.Undefined) -> do something
+if(excelCellValue.CellType == ExcelCellType.Undefined) -> do something
 ```
 
-Cell value is empty:
-
-In Excel it's possible to have a cell set to a type, having colors, borders, ..
-but without any value. The cell is empty (or is blank).
-
+This flag indicates is the cell value is empty:
 
 ```
-if(cellValue.IsEmpty) -> do something
+if(excelCellValue.IsEmpty) -> do something
 ```
 
-In this case, in some situation, the type can be Undefined as explained just above.
 
 ## Get the value
 
@@ -95,32 +91,32 @@ According to the type you can get the value.
 
 
 ```
-if(cellValue.CellType == ExcelCellType.String) 
+if(excelCellValue.CellType == ExcelCellType.String) 
 { 
   Console.WriteLine("value is a string: "+ cellValue.StringValue);
 }
 
-if(cellValue.CellType == ExcelCellType.Integer) 
+if(excelCellValue.CellType == ExcelCellType.Integer) 
 { 
   Console.WriteLine("value is an integer: "+ cellValue.IntegerValue);
 }
 
-if(cellValue.CellType == ExcelCellType.Double) 
+if(excelCellValue.CellType == ExcelCellType.Double) 
 { 
   Console.WriteLine("value is a double: "+ cellValue.DoubleValue);
 }
 
-if(cellValue.CellType == ExcelCellType.DateOnly) 
+if(excelCellValue.CellType == ExcelCellType.DateOnly) 
 { 
   Console.WriteLine("value is a DateOnly: "+ cellValue.DateOnlyValue);
 }
 
-if(cellValue.CellType == ExcelCellType.DateTime) 
+if(excelCellValue.CellType == ExcelCellType.DateTime) 
 { 
   Console.WriteLine("value is a DateTime: "+ cellValue.DateTimeValue);
 }
 
-if(cellValue.CellType == ExcelCellType.TimeOnly) 
+if(excelCellValue.CellType == ExcelCellType.TimeOnly) 
 { 
   Console.WriteLine("value is a TimeOnly: "+ cellValue.TimeOnlyValue);
 }
