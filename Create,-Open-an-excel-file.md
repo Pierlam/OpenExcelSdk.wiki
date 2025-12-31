@@ -8,7 +8,7 @@ ExcelError error;
 ExcelProcessor proc = new ExcelProcessor();
 
 string filename = "C:\Files\mydata.xlsx";
-bool res = proc.Open(filename, out ExcelFile excelFile, out error);
+ExcelFile excelFile = proc.OpenExcelFile(filename);
 ```
 
 If the file does not exists, an error will occured, the method will return false.
@@ -16,6 +16,6 @@ If the file does not exists, an error will occured, the method will return false
 # Create an existing excel file
 
 ```
-res = proc.CreateExcelFile(filename, out ExcelFile excelFile, out error);
+ExcelFile excelFile = proc.CreateExcelFile(filename);
 ```
 
