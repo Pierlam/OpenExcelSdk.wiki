@@ -105,9 +105,9 @@ if(cellValue.CellType == ExcelCellType.Integer)
   Console.WriteLine("value is an integer: "+ cellValue.IntegerValue);
 }
 
-if(cellValueMulti.CellType == ExcelCellType.Double) 
+if(cellValue.CellType == ExcelCellType.Double) 
 { 
-  Console.WriteLine("value is a double: "+ cellValueMulti.DoubleValue);
+  Console.WriteLine("value is a double: "+ cellValue.DoubleValue);
 }
 
 if(cellValue.CellType == ExcelCellType.DateOnly) 
