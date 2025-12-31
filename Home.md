@@ -12,18 +12,22 @@ This Microsoft library is not easy to use, so OpenExcelSdk propose a simple way 
 
 OpenExcelSdk is a kind of wrapper around OpenXML SDK library. OpenExcelSdk offers light and basic framework, main classes are : ExcelFile, ExcelSheet, ExcelRow, ExcelCell. OpenXML SDK classes are always available in each of these classes: SpreadsheetDocument, Sheet, WorkbookPart, Sheet, Row, Cell, ...
 
+## Install the libray and start use it
+
+[This page explains how to install the lib from nuget.](https://github.com/Pierlam/OpenExcelSdk/wiki/01%E2%80%90Install-and-configure-the-library-OpenExcelSdk)
+
 ## Create, Open excel file
 
-[This page explains how to create or open an excel file.](https://github.com/Pierlam/OpenExcelSdk/wiki/Create,-Open-an-excel-file)
+[This page explains how to create or open an excel file.](https://github.com/Pierlam/OpenExcelSdk/wiki/03%E2%80%90Get-or-Create-a-sheet)
 
 ## Create, get a sheet
 
 [This page explains how to create or get a sheet in an excel file.](https://github.com/Pierlam/OpenExcelSdk/wiki/Get-or-Create-a-sheet)
 
-
 ## Get a row
 
-[This page explains how get row one by one from a sheet](https://github.com/Pierlam/OpenExcelSdk/wiki/Get-Row-and-Last-row-index)
+[This page explains how get row one by one from a sheet](https://github.com/Pierlam/OpenExcelSdk/wiki/04%E2%80%90Get-Row-and-Last-row-index)
+
 
 ## Get a cell, the value and the type
 
