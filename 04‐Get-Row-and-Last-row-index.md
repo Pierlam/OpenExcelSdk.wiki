@@ -25,7 +25,7 @@ for(int i=0; i<lastRowIdx; i++)
   // get the current row
   proc.GetRowAt(excelSheet, 0, out ExcelRow row, out error);
 
-  // do something with cells of the row
+  // do something with cells in the row
 }
 
 ```
