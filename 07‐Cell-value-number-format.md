@@ -29,5 +29,5 @@ CellFormat
   BorderId
 ```
 
-There 2 kind of number format, built-in and custom.
+There are 2 kind of number format, built-in and custom.
 
