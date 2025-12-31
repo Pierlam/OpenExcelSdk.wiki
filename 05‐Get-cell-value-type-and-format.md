@@ -12,7 +12,7 @@ ExcelCell excelCell= proc.GetCellAt(excelSheet, 2, 7);
 
 If the cell doesn't exists, excelCell is null.
 
-And it's not an error, The function, will return true.
+It's not an error the function, will return true.
 
 The function will return an error only if an internal problem occurs to get the cell.
 
