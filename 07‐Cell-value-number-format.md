@@ -17,6 +17,17 @@ In OpenXml sdk, it's built like this:
 
 ```
 Cell  
-   
-string format= excelCellValue.NumberFormat;   
+   int? StyleIndex=null or  set a value -> link to a CellFormat 
+
+Sheet
+  List of CellFormat
+
+CellFormat
+  NumberFormatId     
+  FillId
+  FontId
+  BorderId
 ```
+
+There 2 kind of number format, built-in and custom.
+
