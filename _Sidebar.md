@@ -1,1 +1,15 @@
 [Home](https://github.com/Pierlam/OpenExcelSdk/wiki)
+
+[Install and configure the library](https://github.com/Pierlam/OpenExcelSdk/wiki/Install-and-configure-the-library-OpenExcelSdk)
+
+[Open or create an excel file](https://github.com/Pierlam/OpenExcelSdk/wiki/Open-or-create-an-excel-file)
+
+[Get or Create a sheet](https://github.com/Pierlam/OpenExcelSdk/wiki/Get-or-Create-a-sheet)
+
+[Get Row and Last row index](https://github.com/Pierlam/OpenExcelSdk/wiki/Get-Row-and-Last-row-index)
+
+[Get cell value type and format](https://github.com/Pierlam/OpenExcelSdk/wiki/Get-cell-value-type-and-format)
+
+[Set cell value](https://github.com/Pierlam/OpenExcelSdk/wiki/Set-cell-value)
+
+[Cell value number format](https://github.com/Pierlam/OpenExcelSdk/wiki/Cell-value-number-format)
