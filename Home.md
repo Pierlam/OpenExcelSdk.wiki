@@ -14,29 +14,28 @@ OpenExcelSdk is a kind of wrapper around OpenXML SDK library. OpenExcelSdk offer
 
 ## Install the libray and start use it
 
-[This page explains how to install the lib from nuget.](https://github.com/Pierlam/OpenExcelSdk/wiki/01%E2%80%90Install-and-configure-the-library-OpenExcelSdk)
+[This page explains how to install the lib from nuget.](https://github.com/Pierlam/OpenExcelSdk/wiki/Install-and-configure-the-library-OpenExcelSdk)
 
 ## Open or Create an Open excel file
 
-[This page explains how to create or open an excel file.](https://github.com/Pierlam/OpenExcelSdk/wiki/02%E2%80%90Open-or-create-an-excel-file)
+[This page explains how to open or create an excel file.](https://github.com/Pierlam/OpenExcelSdk/wiki/Open-or-create-an-excel-file)
 
 ## Create, get a sheet
 
-[This page explains how to create or get a sheet in an excel file.](https://github.com/Pierlam/OpenExcelSdk/wiki/03%E2%80%90Get-or-Create-a-sheet)
+[This page explains how to create or get a sheet in an excel file.](https://github.com/Pierlam/OpenExcelSdk/wiki/Get-or-Create-a-sheet)
 
 ## Get a row
 
-[This page explains how get row one by one from a sheet.](https://github.com/Pierlam/OpenExcelSdk/wiki/04%E2%80%90Get-Row-and-Last-row-index)
+[This page explains how get row one by one from a sheet.](https://github.com/Pierlam/OpenExcelSdk/wiki/Get-Row-and-Last-row-index)
 
 
 ## Get a cell, the value and the type
 
-[This page explains how to get cell, value type and data format.](https://github.com/Pierlam/OpenExcelSdk/wiki/05%E2%80%90Get-cell-value-type-and-format)
+[This page explains how to get cell, value type and data format.](https://github.com/Pierlam/OpenExcelSdk/wiki/Get-cell-value-type-and-format)
 
 ## Set a value into a cell
 
 [This page explains how to set a value into a cell.](https://github.com/Pierlam/OpenExcelSdk/wiki/06%E2%80%90Set-cell-value)
 
-## Cell Value Number Format
 
 [This page explains what is Number format.](https://github.com/Pierlam/OpenExcelSdk/wiki/07%E2%80%90Cell-value-number-format)
