@@ -20,16 +20,16 @@ OpenExcelSdk is a kind of wrapper around OpenXML SDK library. OpenExcelSdk offer
 
 [This page explains how to open or create an excel file.](https://github.com/Pierlam/OpenExcelSdk/wiki/Open-or-create-an-excel-file)
 
-## Create, get a sheet
+## Get or create a sheet
 
 [This page explains how to create or get a sheet in an excel file.](https://github.com/Pierlam/OpenExcelSdk/wiki/Get-or-Create-a-sheet)
 
-## Get a row
+## Get a row and last row index
 
 [This page explains how get row one by one from a sheet.](https://github.com/Pierlam/OpenExcelSdk/wiki/Get-Row-and-Last-row-index)
 
 
-## Get a cell, the value and the type
+## Get a cell value type and format
 
 [This page explains how to get cell, value type and data format.](https://github.com/Pierlam/OpenExcelSdk/wiki/Get-cell-value-type-and-format)
 
