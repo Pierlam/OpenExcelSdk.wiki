@@ -12,7 +12,7 @@ This Microsoft library is not easy to use, so OpenExcelSdk propose a simple way 
 
 OpenExcelSdk is a kind of wrapper around OpenXML SDK library. OpenExcelSdk offers light and basic framework, main classes are : ExcelFile, ExcelSheet, ExcelRow, ExcelCell. OpenXML SDK classes are always available in each of these classes: SpreadsheetDocument, Sheet, WorkbookPart, Sheet, Row, Cell, ...
 
-## Install the libray and start use it
+## Install and configure the libray
 
 [This page explains how to install the lib from nuget.](https://github.com/Pierlam/OpenExcelSdk/wiki/Install-and-configure-the-library-OpenExcelSdk)
 
