@@ -10,6 +10,8 @@
 
 [Get cell value type and format](https://github.com/Pierlam/OpenExcelSdk/wiki/Get-cell-value-type-and-format)
 
+[Get cell currency](https://github.com/Pierlam/OpenExcelSdk/wiki/Get-cell-currency)
+
 [Set cell value](https://github.com/Pierlam/OpenExcelSdk/wiki/Set-cell-value)
 
 [Cell value number format](https://github.com/Pierlam/OpenExcelSdk/wiki/Cell-value-number-format)
