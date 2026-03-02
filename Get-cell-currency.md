@@ -15,8 +15,6 @@ cellValue = proc.GetCellValue(excelSheet, "B2");
 For now, all these currencies are managed:
 
 ```
-cellValue.Currency.Name:
-
 public enum CurrencyName:
 
 Euro
