@@ -10,6 +10,7 @@ cellValue = proc.GetCellValue(excelSheet, "B2");
 // cellValue.DoubleValue -> 120.00
 // cellValue.Currency -> is set (not null)
 // cellValue.Currency.Name= CurrencyName.Euro
+// cellValue.Currency.Code= CurrencyCode.EUR
 ```
 
 For now, all these currencies are managed:
@@ -28,7 +29,22 @@ CanadianDollar
 ChineseYuan
 NewZealandDollar
 Bitcoin
+```
 
+```
+public enum CurrencyCode:
+
+EUR
+USD
+GBP
+CHF
+JPY
+KWR
+AUD
+CAD
+CNY
+NZD
+BTC
 ```
 
 
