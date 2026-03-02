@@ -44,3 +44,8 @@ OpenExcelSdk is a kind of wrapper around OpenXML SDK library. OpenExcelSdk offer
 ## What is NumberFormat
 
 [This page explains what is Number format.](https://github.com/Pierlam/OpenExcelSdk/wiki/Cell-value-number-format)
+
+## OpenExcelExport tool
+
+[This page talk about the OpenExcelExport tool, useful application to extract main content from an Excel File.](https://github.com/Pierlam/OpenExcelSdk/wiki/OpenExcelExport-tool)
+
