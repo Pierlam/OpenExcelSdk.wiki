@@ -1,10 +1,11 @@
 # Get a row
 
 It's possible to get a row by index from a sheet.
+If the row is wrong or if there is no row, the function return null.
 
 ```
-// get the row at index 0, the first one
-ExcelRow excelRow = proc.GetRowAt(excelSheet, 0);
+// get the row at index 1, the first one
+ExcelRow excelRow = proc.GetRowAt(excelSheet, 1);
 if (!res)
 	Console.WriteLine("ERROR, unable to read the row");
 ```
