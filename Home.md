@@ -29,7 +29,7 @@ OpenExcelSdk is a kind of wrapper around OpenXML SDK library. OpenExcelSdk offer
 [This page explains how get row one by one from a sheet.](https://github.com/Pierlam/OpenExcelSdk/wiki/Get-Row-and-Last-row-index)
 
 
-## Get a cell value type and format
+## Get cell value type and format
 
 [This page explains how to get cell, value type and data format.](https://github.com/Pierlam/OpenExcelSdk/wiki/Get-cell-value-type-and-format)
 
