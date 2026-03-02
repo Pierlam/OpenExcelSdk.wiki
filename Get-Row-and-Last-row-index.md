@@ -24,7 +24,7 @@ Console.WriteLine("last row idx: " + lastRowIdx);
 for(int i=1; i =< lastRowIdx; i++)
 { 
   // get the current row
-  ExcelRow excelRow = = proc.GetRowAt(excelSheet, i);
+  ExcelRow excelRow = proc.GetRowAt(excelSheet, i);
 
   // do something with cells in the row
 }
