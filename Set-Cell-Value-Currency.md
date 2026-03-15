@@ -14,7 +14,7 @@ Same as in Excel, you can set a currency value with specifing these information:
 Example:
 
 ```
-// -62,00 € - the value will displayed in red, the negative sign will be displayed
+// -62,00 € - the value is negative so it will displayed in red, the negative sign will be displayed
 proc.SetCellValueCurrency(excelSheet, "B6", -62, CurrencyFormat.CurrencyRedNegative, CurrencyName.Euro, 2);
 ```
 
