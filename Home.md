@@ -43,7 +43,7 @@ OpenExcelSdk is a kind of wrapper around OpenXML SDK library. OpenExcelSdk offer
 
 ## Copy cell value
 
-[This page explains how to Copy the value of cell to anothier Exlce file.](https://github.com/Pierlam/OpenExcelSdk/wiki/Copy-Cell-Value)
+[This page explains how to Copy the value of cell to another Exlce file.](https://github.com/Pierlam/OpenExcelSdk/wiki/Copy-Cell-Value)
 
 ## What is NumberFormat
 
