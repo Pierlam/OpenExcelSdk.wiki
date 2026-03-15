@@ -18,7 +18,7 @@ Example:
 proc.SetCellValueCurrency(excelSheet, "B6", -62, CurrencyFormat.CurrencyRedNegative, CurrencyName.Euro, 2);
 ```
 
-# List of managed curency
+# List of managed currencies
 
 ```
 Euro,
