@@ -1,4 +1,4 @@
-# Set Cell value currency - accounting
+# Set Cell value currency, how to
 
 Same as in Excel, you can set a currency value with specifing these information:
 
@@ -16,4 +16,21 @@ Example:
 ```
 // -62,00 €
 proc.SetCellValueCurrency(excelSheet, "B6", -62, CurrencyFormat.CurrencyRedNegative, CurrencyName.Euro, 2);
+```
+
+# List of managed curency
+
+```
+Euro,
+UsDollar,
+BritishPound,
+SwissFranc,
+JapaneseYen,
+SouthKoreanWon,
+AustralianDollar,
+CanadianDollar,
+ChineseYuan,
+NewZealandDollar,
+SingaporeDollar,
+Bitcoin
 ```
