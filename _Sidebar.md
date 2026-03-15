@@ -14,6 +14,8 @@
 
 [Set cell value](https://github.com/Pierlam/OpenExcelSdk/wiki/Set-cell-value)
 
+[Set cell currency value](https://github.com/Pierlam/OpenExcelSdk/wiki/Set-Cell-Value-Currency)
+
 [Copy cell value](https://github.com/Pierlam/OpenExcelSdk/wiki/Copy-Cell-Value)
 
 [Cell value number format](https://github.com/Pierlam/OpenExcelSdk/wiki/Cell-value-number-format)
