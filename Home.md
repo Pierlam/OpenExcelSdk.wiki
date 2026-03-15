@@ -45,6 +45,10 @@ OpenExcelSdk is a kind of wrapper around OpenXML SDK library. OpenExcelSdk offer
 
 [This page explains how to Copy the value of cell to another Exlce file.](https://github.com/Pierlam/OpenExcelSdk/wiki/Copy-Cell-Value)
 
+## Set a value currency into a cell
+
+[This page explains how to set a currency value into a cell.](https://github.com/Pierlam/OpenExcelSdk/wiki/Set-Cell-Value-Currency)
+
 ## What is NumberFormat
 
 [This page explains what is Number format.](https://github.com/Pierlam/OpenExcelSdk/wiki/Cell-value-number-format)
