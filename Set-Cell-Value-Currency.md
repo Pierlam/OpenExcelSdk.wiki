@@ -4,7 +4,7 @@ Same as in Excel, you can set a currency value with specifing these information:
 
 -The value
 
--The format: CUrrency, Accounting, CurrencyRedNegative, CurrencyRedNegativeNoSign, CurrencyLeftSpace
+-The format: Currency, Accounting, CurrencyRedNegative, CurrencyRedNegativeNoSign, CurrencyLeftSpace
 
 -The name: Euro, UsDollar, BritishPound, ... and more ...
 
