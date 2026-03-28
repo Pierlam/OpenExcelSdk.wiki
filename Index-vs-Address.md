@@ -18,6 +18,9 @@ If some rows are empty, there does not exists, so there is no data for them.
 // get the index or position of the last existing row
 int lastRowIdx = proc.GetLastRowIndex(excelSheet);
 
+// get the row by index (in existing rows!), if the row doesn't exists, row is null, it's not an error
+ExcelRow excelRow = proc.GetRowAtIndex(excelSheet, r);
+
 // get cells of the row, only existing cells!
 List<ExcelCell> listCells = proc.GetRowCells(excelSheet, excelRow);
 
