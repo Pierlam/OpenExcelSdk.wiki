@@ -21,7 +21,7 @@ int lastRowIdx = proc.GetLastRowIndex(excelSheet);
 // get the row by index (in existing rows!), if the row doesn't exists, row is null, it's not an error
 ExcelRow excelRow = proc.GetRowAtIndex(excelSheet, r);
 
-// get cells of the row, only existing cells!
+// get cells of the row, only existing ones!
 List<ExcelCell> listCells = proc.GetRowCells(excelSheet, excelRow);
 
 ```
