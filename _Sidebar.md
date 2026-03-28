@@ -6,7 +6,7 @@
 
 [Get or Create a sheet](https://github.com/Pierlam/OpenExcelSdk/wiki/Get-or-Create-a-sheet)
 
-[scan cells of a datatable, row by row](https://github.com/Pierlam/OpenExcelSdk/wiki/Get-Row-and-Last-row-index)
+[scan cells of a datatable, row by row](https://github.com/Pierlam/OpenExcelSdk/wiki/Scan-cells-of-a-datatable,-row-by-row)
 
 [Get cell value type and format](https://github.com/Pierlam/OpenExcelSdk/wiki/Get-cell-value-type-and-format)
 
