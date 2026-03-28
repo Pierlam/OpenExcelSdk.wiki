@@ -1,8 +1,11 @@
-There are two to access a row or a cell:
+There are two way to access a row or a cell:
 
 1. By Index
 
 2. By Address
+
+It's related to the underlying OpenXML library.
+Only existing rows and cells are defined in an excel file.
 
 
 ## Get a row or a cell by index
