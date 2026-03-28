@@ -6,6 +6,8 @@
 
 [Get or Create a sheet](https://github.com/Pierlam/OpenExcelSdk/wiki/Get-or-Create-a-sheet)
 
+[Index vs Address](https://github.com/Pierlam/OpenExcelSdk/wiki/Index-vs-Address)
+
 [scan cells of a datatable, row by row](https://github.com/Pierlam/OpenExcelSdk/wiki/Scan-cells-of-a-datatable,-row-by-row)
 
 [Get cell value type and format](https://github.com/Pierlam/OpenExcelSdk/wiki/Get-cell-value-type-and-format)
