@@ -10,7 +10,7 @@
 
 [Get cell value type and format](https://github.com/Pierlam/OpenExcelSdk/wiki/Get-cell-value-type-and-format)
 
-[Get cell currency](https://github.com/Pierlam/OpenExcelSdk/wiki/https://github.com/Pierlam/OpenExcelSdk/wiki/Scan-cells-of-a-datatable,-row-by-rowGet-cell-currency)
+[Get cell currency](https://github.com/Pierlam/OpenExcelSdk/wiki/Get-cell-currency)
 
 [Set cell value](https://github.com/Pierlam/OpenExcelSdk/wiki/Set-cell-value)
 
