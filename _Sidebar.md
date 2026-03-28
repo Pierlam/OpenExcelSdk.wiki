@@ -6,11 +6,11 @@
 
 [Get or Create a sheet](https://github.com/Pierlam/OpenExcelSdk/wiki/Get-or-Create-a-sheet)
 
-[Get Row and Last row index](https://github.com/Pierlam/OpenExcelSdk/wiki/Get-Row-and-Last-row-index)
+[scan cells of a datatable, row by row](https://github.com/Pierlam/OpenExcelSdk/wiki/Get-Row-and-Last-row-index)
 
 [Get cell value type and format](https://github.com/Pierlam/OpenExcelSdk/wiki/Get-cell-value-type-and-format)
 
-[Get cell currency](https://github.com/Pierlam/OpenExcelSdk/wiki/Get-cell-currency)
+[Get cell currency](https://github.com/Pierlam/OpenExcelSdk/wiki/https://github.com/Pierlam/OpenExcelSdk/wiki/Scan-cells-of-a-datatable,-row-by-rowGet-cell-currency)
 
 [Set cell value](https://github.com/Pierlam/OpenExcelSdk/wiki/Set-cell-value)
 
