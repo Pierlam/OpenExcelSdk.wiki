@@ -16,7 +16,7 @@ ExcelSheet excelSheet = proc.GetSheetByName(excelFile, "Sheet1");
 
 # Create a new sheet in an excel file
 
-In an excel file, create a new sheet, it will added after the las sheet.
+In an excel file, create a new sheet, it will added after the last existing sheet.
 
 ```
 ExcelSheet excelSheet = proc.CreateSheet(excelFile, "mysheet");
