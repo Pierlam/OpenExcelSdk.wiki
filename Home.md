@@ -29,7 +29,7 @@ OpenExcelSdk is a kind of wrapper around OpenXML SDK library. OpenExcelSdk offer
 
 ## Scan cells of a datatable, row by row
 
-[This page explains how to scan cells of a datatable, row by row.](https://github.com/Pierlam/OpenExcelSdk/wiki/Get-Row-and-Last-row-index)
+[This page explains how to scan cells of a datatable, row by row.](https://github.com/Pierlam/OpenExcelSdk/wiki/Scan-cells-of-a-datatable,-row-by-row)
 
 
 ## Get cell value type and format
