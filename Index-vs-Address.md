@@ -7,6 +7,9 @@ There are two way to access a row or a cell:
 It's related to the underlying OpenXML library.
 Only existing rows and cells are defined in an excel file.
 
+An index is a counter or a position of existing rows or cells.
+
+An address is absolute even if a row (or a cell) does not exists.
 
 ## Get a row or a cell by index
 
