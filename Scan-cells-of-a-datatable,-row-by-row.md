@@ -23,8 +23,8 @@ for (int r = 1; r <= lastRowIdx; r++)
 }
 ```
 
-## 2. Scan only all rows but only existing cells
-You can scan all rows of a datatable, even empty rows, but only existing cells are scanned.
+## 2. Scan all rows but only existing cells
+Here is the way to scan all rows of a datatable, even empty rows, but only existing cells are scanned.
 
 ```
 int lastRowAddr = proc.GetLastRowAddress(excelSheet);
@@ -43,9 +43,9 @@ for (int r = 1; r <= lastRowAddr; r++)
 }
 ```
 
-## 3. Scan only all rows and all cells
+## 3. Scan all rows and all cells
 
-You can scan all rows of a datatable, even empty rows, and also all cells of each row, even empty cells.
+Here is the way to scan all rows of a datatable, even empty rows, and also all cells of each row, even empty cells.
 
 ```
 int lastRowAddr = proc.GetLastRowAddress(excelSheet);
