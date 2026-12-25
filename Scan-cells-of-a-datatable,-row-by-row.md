@@ -1,4 +1,4 @@
-There are There ways to scan cells of a datatable, row by row.
+There are 3 ways to scan cells of a datatable, row by row.
 
 ## 1. Scan only existing rows and cells
 Based on OpenXML SDK, this is the default way to scan cells of a datatable, row by row. Only existing rows and cells are scanned.
