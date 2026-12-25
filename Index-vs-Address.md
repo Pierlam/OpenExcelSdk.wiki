@@ -12,7 +12,7 @@ Only existing rows and cells are defined in an excel file.
 
 Access a row or a cell by index means you scan only existing ones. It's the way of running of the underlying OpenXML library.
 
-If some rows are empty, there does not exists, so there is no data for them.
+If some rows are empty, they does not exists, so there is no data for them.
 
 ```
 // get the index or position of the last existing row
